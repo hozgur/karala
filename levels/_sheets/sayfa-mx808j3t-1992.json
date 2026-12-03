@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx808j3t-1992",
+  "file": "sayfa-mx808j3t-1992.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "mermaid",
+      "name": "Deniz kızı"
+    },
+    {
+      "en": "ballerina",
+      "name": "Balerin"
+    },
+    {
+      "en": "cowboy",
+      "name": "Kovboy"
+    },
+    {
+      "en": "violin",
+      "name": "Keman"
+    },
+    {
+      "en": "piano",
+      "name": "Piyano"
+    },
+    {
+      "en": "trumpet",
+      "name": "Trompet"
+    },
+    {
+      "en": "drum",
+      "name": "Davul"
+    },
+    {
+      "en": "microscope",
+      "name": "Mikroskop"
+    },
+    {
+      "en": "telescope",
+      "name": "Teleskop"
+    },
+    {
+      "en": "sewing machine",
+      "name": "Dikiş makinesi"
+    },
+    {
+      "en": "typewriter",
+      "name": "Daktilo"
+    },
+    {
+      "en": "camera",
+      "name": "Fotoğraf makinesi"
+    },
+    {
+      "en": "gramophone",
+      "name": "Gramofon"
+    },
+    {
+      "en": "chandelier",
+      "name": "Avize"
+    },
+    {
+      "en": "palm tree",
+      "name": "Palmiye"
+    },
+    {
+      "en": "bonsai tree",
+      "name": "Bonsai"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1754257448,
+  "createdAt": "2026-12-03T20:26:01.723Z"
+}

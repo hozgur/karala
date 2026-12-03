@@ -1,0 +1,23 @@
+{
+  "name": "Dondurma",
+  "size": 10,
+  "rows": [
+    ".....#....",
+    "....##....",
+    "...####...",
+    "...####...",
+    "...####...",
+    "....##....",
+    "....##....",
+    "....##....",
+    "....##....",
+    ".........."
+  ],
+  "difficulty": "kolay",
+  "sheet": "sayfa-mx80cida-52de",
+  "pack": "baslangic-b49a",
+  "order": 39,
+  "subject": "ice cream cone",
+  "id": "dondurma-10-a606be",
+  "createdAt": "2026-12-03T20:29:07.428Z"
+}

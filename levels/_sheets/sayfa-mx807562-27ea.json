@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx807562-27ea",
+  "file": "sayfa-mx807562-27ea.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "bell",
+      "name": "Zil"
+    },
+    {
+      "en": "anchor",
+      "name": "Çapa"
+    },
+    {
+      "en": "crown",
+      "name": "Taç"
+    },
+    {
+      "en": "diamond gem",
+      "name": "Elmas"
+    },
+    {
+      "en": "leaf",
+      "name": "Yaprak"
+    },
+    {
+      "en": "pear",
+      "name": "Armut"
+    },
+    {
+      "en": "cherry",
+      "name": "Kiraz"
+    },
+    {
+      "en": "candle",
+      "name": "Mum"
+    },
+    {
+      "en": "hat",
+      "name": "Şapka"
+    },
+    {
+      "en": "sock",
+      "name": "Çorap"
+    },
+    {
+      "en": "boot",
+      "name": "Çizme"
+    },
+    {
+      "en": "bottle",
+      "name": "Şişe"
+    },
+    {
+      "en": "hammer",
+      "name": "Çekiç"
+    },
+    {
+      "en": "axe",
+      "name": "Balta"
+    },
+    {
+      "en": "flower",
+      "name": "Çiçek"
+    },
+    {
+      "en": "tulip",
+      "name": "Lale"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1216710346,
+  "createdAt": "2026-12-03T20:24:57.016Z"
+}

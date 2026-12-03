@@ -1,0 +1,19 @@
+{
+  "id": "sayfa-mx8082gi-3e59",
+  "file": "sayfa-mx8082gi-3e59.png",
+  "cols": 2,
+  "rows": 1,
+  "subjects": [
+    {
+      "en": "windmill",
+      "name": "Yel değirmeni"
+    },
+    {
+      "en": "castle",
+      "name": "Kale"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1264330377,
+  "createdAt": "2026-12-03T20:25:40.151Z"
+}

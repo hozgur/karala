@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx807aox-17b5",
+  "file": "sayfa-mx807aox-17b5.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "cactus",
+      "name": "Kaktüs"
+    },
+    {
+      "en": "duck",
+      "name": "Ördek"
+    },
+    {
+      "en": "snail",
+      "name": "Salyangoz"
+    },
+    {
+      "en": "bone",
+      "name": "Kemik"
+    },
+    {
+      "en": "light bulb",
+      "name": "Ampul"
+    },
+    {
+      "en": "balloon",
+      "name": "Balon"
+    },
+    {
+      "en": "kite",
+      "name": "Uçurtma"
+    },
+    {
+      "en": "ice cream cone",
+      "name": "Dondurma"
+    },
+    {
+      "en": "lollipop",
+      "name": "Lolipop"
+    },
+    {
+      "en": "cupcake",
+      "name": "Kek"
+    },
+    {
+      "en": "pine tree",
+      "name": "Çam"
+    },
+    {
+      "en": "tent",
+      "name": "Çadır"
+    },
+    {
+      "en": "envelope",
+      "name": "Zarf"
+    },
+    {
+      "en": "padlock",
+      "name": "Kilit"
+    },
+    {
+      "en": "magnet",
+      "name": "Mıknatıs"
+    },
+    {
+      "en": "mitten",
+      "name": "Eldiven"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1274333958,
+  "createdAt": "2026-12-03T20:25:04.170Z"
+}

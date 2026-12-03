@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx807wt6-2b05",
+  "file": "sayfa-mx807wt6-2b05.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "shark",
+      "name": "Köpek balığı"
+    },
+    {
+      "en": "seahorse",
+      "name": "Denizatı"
+    },
+    {
+      "en": "starfish",
+      "name": "Denizyıldızı"
+    },
+    {
+      "en": "teapot",
+      "name": "Çaydanlık"
+    },
+    {
+      "en": "car",
+      "name": "Araba"
+    },
+    {
+      "en": "guitar",
+      "name": "Gitar"
+    },
+    {
+      "en": "scissors",
+      "name": "Makas"
+    },
+    {
+      "en": "chair",
+      "name": "Sandalye"
+    },
+    {
+      "en": "lamp",
+      "name": "Lamba"
+    },
+    {
+      "en": "telephone",
+      "name": "Telefon"
+    },
+    {
+      "en": "clock",
+      "name": "Saat"
+    },
+    {
+      "en": "glasses",
+      "name": "Gözlük"
+    },
+    {
+      "en": "bicycle",
+      "name": "Bisiklet"
+    },
+    {
+      "en": "airplane",
+      "name": "Uçak"
+    },
+    {
+      "en": "train",
+      "name": "Tren"
+    },
+    {
+      "en": "lighthouse",
+      "name": "Deniz feneri"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1316612146,
+  "createdAt": "2026-12-03T20:25:32.826Z"
+}

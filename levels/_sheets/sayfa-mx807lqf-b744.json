@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx807lqf-b744",
+  "file": "sayfa-mx807lqf-b744.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "cat",
+      "name": "Kedi"
+    },
+    {
+      "en": "dog",
+      "name": "Köpek"
+    },
+    {
+      "en": "rabbit",
+      "name": "Tavşan"
+    },
+    {
+      "en": "bird",
+      "name": "Kuş"
+    },
+    {
+      "en": "butterfly",
+      "name": "Kelebek"
+    },
+    {
+      "en": "turtle",
+      "name": "Kaplumbağa"
+    },
+    {
+      "en": "elephant",
+      "name": "Fil"
+    },
+    {
+      "en": "giraffe",
+      "name": "Zürafa"
+    },
+    {
+      "en": "penguin",
+      "name": "Penguen"
+    },
+    {
+      "en": "owl",
+      "name": "Baykuş"
+    },
+    {
+      "en": "whale",
+      "name": "Balina"
+    },
+    {
+      "en": "dolphin",
+      "name": "Yunus"
+    },
+    {
+      "en": "crab",
+      "name": "Yengeç"
+    },
+    {
+      "en": "octopus",
+      "name": "Ahtapot"
+    },
+    {
+      "en": "squirrel",
+      "name": "Sincap"
+    },
+    {
+      "en": "horse",
+      "name": "At"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1317225190,
+  "createdAt": "2026-12-03T20:25:18.505Z"
+}

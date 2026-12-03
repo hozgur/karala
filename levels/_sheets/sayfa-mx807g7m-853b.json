@@ -1,0 +1,19 @@
+{
+  "id": "sayfa-mx807g7m-853b",
+  "file": "sayfa-mx807g7m-853b.png",
+  "cols": 2,
+  "rows": 1,
+  "subjects": [
+    {
+      "en": "ghost",
+      "name": "Hayalet"
+    },
+    {
+      "en": "rocket",
+      "name": "Roket"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1093409259,
+  "createdAt": "2026-12-03T20:25:11.335Z"
+}

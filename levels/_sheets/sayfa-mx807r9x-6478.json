@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx807r9x-6478",
+  "file": "sayfa-mx807r9x-6478.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "cow",
+      "name": "İnek"
+    },
+    {
+      "en": "pig",
+      "name": "Domuz"
+    },
+    {
+      "en": "sheep",
+      "name": "Koyun"
+    },
+    {
+      "en": "rooster",
+      "name": "Horoz"
+    },
+    {
+      "en": "swan",
+      "name": "Kuğu"
+    },
+    {
+      "en": "frog",
+      "name": "Kurbağa"
+    },
+    {
+      "en": "snake",
+      "name": "Yılan"
+    },
+    {
+      "en": "bat",
+      "name": "Yarasa"
+    },
+    {
+      "en": "spider",
+      "name": "Örümcek"
+    },
+    {
+      "en": "bee",
+      "name": "Arı"
+    },
+    {
+      "en": "ladybug",
+      "name": "Uğur böceği"
+    },
+    {
+      "en": "mouse",
+      "name": "Fare"
+    },
+    {
+      "en": "fox",
+      "name": "Tilki"
+    },
+    {
+      "en": "deer",
+      "name": "Geyik"
+    },
+    {
+      "en": "camel",
+      "name": "Deve"
+    },
+    {
+      "en": "kangaroo",
+      "name": "Kanguru"
+    }
+  ],
+  "style": "siluet",
+  "seed": 517229553,
+  "createdAt": "2026-12-03T20:25:25.669Z"
+}

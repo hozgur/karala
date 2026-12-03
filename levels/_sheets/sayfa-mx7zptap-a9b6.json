@@ -1,0 +1,27 @@
+{
+  "id": "sayfa-mx7zptap-a9b6",
+  "file": "sayfa-mx7zptap-a9b6.png",
+  "cols": 2,
+  "rows": 2,
+  "subjects": [
+    {
+      "en": "cat",
+      "name": "Kedi"
+    },
+    {
+      "en": "tree",
+      "name": "Ağaç"
+    },
+    {
+      "en": "house",
+      "name": "Ev"
+    },
+    {
+      "en": "fish",
+      "name": "Balık"
+    }
+  ],
+  "style": "siluet",
+  "seed": 181594595,
+  "createdAt": "2026-12-03T20:11:28.505Z"
+}
