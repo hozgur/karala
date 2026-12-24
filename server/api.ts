@@ -6,7 +6,7 @@ import path from 'node:path';
 import type { Plugin } from 'vite';
 import type { Icon } from '../src/core/imageGrid.ts';
 import type { Level, Pack, PackResult, SheetMeta, SheetStyle, SheetSubject } from '../src/core/types.ts';
-import { buildPuzzle, decodeIcons } from './pipeline.ts';
+import { buildPuzzle, decodeSheet } from './pipeline.ts';
 
 const LEVELS_DIR = path.resolve('levels');
 const SHEETS_DIR = path.join(LEVELS_DIR, '_sheets');
@@ -18,6 +18,8 @@ const GENERATE_TIMEOUT_MS = 5 * 60 * 1000;
 /** Sayfadan çıkan ikon tek çözümlü bulmaca vermezse konu başına tekil yeniden üretim sayısı. */
 const SINGLE_RETRIES = 2;
 const REPLACE_ATTEMPTS = 3;
+/** Model istenen ızgarayı tutturamazsa sayfa başına üretim denemesi. */
+const SHEET_ATTEMPTS = 3;
 
 // Yerel üretici aynı anda tek iş yürütür; üretim isteklerini sıraya diz.
 let generationQueue: Promise<unknown> = Promise.resolve();
@@ -28,11 +30,10 @@ function queued<T>(job: () => Promise<T>): Promise<T> {
 }
 
 class HttpError extends Error {
-  constructor(
-    public status: number,
-    message: string,
-  ) {
+  status: number;
+  constructor(status: number, message: string) {
     super(message);
+    this.status = status;
   }
 }
 
@@ -58,7 +59,7 @@ export function buildPrompt(subjects: string[], style: SheetStyle): string {
   const look =
     style === 'kontur'
       ? 'Each icon is 1-bit black and white pixel art drawn with thick black outlines on a coarse 32x32 pixel grid with large crisp square pixels, no anti-aliasing, no gradients.'
-      : 'Each icon is a solid black silhouette with flat bold chunky shapes, no gradients, no fine details.';
+      : 'Each icon is a solid black silhouette with flat bold chunky shapes, no gradients, no fine details, no thin lines. Each icon is a large close-up that fills a square frame.';
   if (subjects.length === 1) {
     return `A single icon of a ${subjects[0]}, centered on a pure white background with clear white margins. ${look} No text, no borders.`;
   }
@@ -94,28 +95,34 @@ function runQwen(prompt: string, outFile: string, quality: boolean): Promise<num
   });
 }
 
-/** Bir ikon sayfası üretir, üst verisini yazar ve dilimlenmiş ikonları döndürür. */
+/**
+ * Bir ikon sayfası üretir, üst verisini yazar ve dilimlenmiş ikonları döndürür.
+ * Model istenen ızgarayı tutturamazsa (örn. 4×4 yerine 3×4 çizerse) görseli atıp
+ * yeniden üretir; hiçbir denemede tutmazsa null döner.
+ */
 async function createSheet(
   subjects: SheetSubject[],
   style: SheetStyle,
   quality: boolean,
-): Promise<{ meta: SheetMeta; icons: (Icon | null)[] }> {
-  const id = `sayfa-${Date.now().toString(36)}-${crypto.randomBytes(2).toString('hex')}`;
+): Promise<{ meta: SheetMeta; icons: (Icon | null)[] } | null> {
+  const layout = sheetLayout(subjects.length);
   await fs.mkdir(SHEETS_DIR, { recursive: true });
-  const file = path.join(SHEETS_DIR, `${id}.png`);
-  const seed = await runQwen(buildPrompt(subjects.map((s) => s.en), style), file, quality);
-  const meta: SheetMeta = {
-    id,
-    file: `${id}.png`,
-    ...sheetLayout(subjects.length),
-    subjects,
-    style,
-    seed,
-    createdAt: new Date().toISOString(),
-  };
-  await fs.writeFile(path.join(SHEETS_DIR, `${id}.json`), JSON.stringify(meta, null, 2));
-  const icons = decodeIcons(await fs.readFile(file), meta.cols, meta.rows);
-  return { meta, icons };
+  for (let attempt = 0; attempt < SHEET_ATTEMPTS; attempt++) {
+    const id = `sayfa-${Date.now().toString(36)}-${crypto.randomBytes(2).toString('hex')}`;
+    const file = path.join(SHEETS_DIR, `${id}.png`);
+    const seed = await runQwen(buildPrompt(subjects.map((s) => s.en), style), file, quality);
+    const { icons, fits } = decodeSheet(await fs.readFile(file), layout.cols, layout.rows);
+    const filled = icons.slice(0, subjects.length).every(Boolean);
+    if (!fits || !filled) {
+      console.warn(`[karala] ${id} ${layout.cols}×${layout.rows} ızgaraya uymuyor, yeniden üretiliyor.`);
+      await fs.rm(file, { force: true });
+      continue;
+    }
+    const meta: SheetMeta = { id, file: `${id}.png`, ...layout, subjects, style, seed, createdAt: new Date().toISOString() };
+    await fs.writeFile(path.join(SHEETS_DIR, `${id}.json`), JSON.stringify(meta, null, 2));
+    return { meta, icons };
+  }
+  return null;
 }
 
 async function writeLevel(fields: Omit<Level, 'id' | 'createdAt'>): Promise<Level> {
@@ -138,9 +145,9 @@ async function buildSingle(
   attempts: number,
 ): Promise<{ rows: string[]; difficulty: Level['difficulty']; sheet: string } | null> {
   for (let i = 0; i < attempts; i++) {
-    const { meta, icons } = await createSheet([subject], style, quality);
-    const built = icons[0] ? buildPuzzle(icons[0], size) : null;
-    if (built) return { ...built, sheet: meta.id };
+    const sheet = await createSheet([subject], style, quality);
+    const built = sheet?.icons[0] ? buildPuzzle(sheet.icons[0], size) : null;
+    if (sheet && built) return { ...built, sheet: sheet.meta.id };
   }
   return null;
 }
@@ -183,12 +190,14 @@ async function createPack(
     const chunk = subjects.slice(start, start + count);
     const chunkStart = start;
     start += count;
-    const { meta, icons } = await createSheet(chunk, style, quality);
+    // Sayfa ızgarayı tutturamazsa konular tek tek üretilir.
+    const sheet = await createSheet(chunk, style, quality);
     for (let i = 0; i < chunk.length; i++) {
       const subject = chunk[i];
-      const fromSheet = icons[i] ? buildPuzzle(icons[i]!, size) : null;
-      const built = fromSheet
-        ? { ...fromSheet, sheet: meta.id }
+      const icon = sheet?.icons[i];
+      const fromSheet = icon ? buildPuzzle(icon, size) : null;
+      const built = fromSheet && sheet
+        ? { ...fromSheet, sheet: sheet.meta.id }
         : await buildSingle(subject, size, style, quality, SINGLE_RETRIES);
       if (!built) {
         failed.push(subject.name);
@@ -254,6 +263,52 @@ async function replaceLevel(id: string, body: any): Promise<Level> {
   });
   await fs.rm(path.join(LEVELS_DIR, `${old.id}.json`), { force: true });
   return level;
+}
+
+/**
+ * Kayıtlı bir sayfayı aynı konularla yeniden üretir ve ondan türemiş seviyeleri
+ * yeni sayfadan yeniden çıkarır; ad, paket ve sıra korunur, eski seviyeler silinir.
+ */
+export async function regenerateSheet(id: string, quality: boolean): Promise<{ levels: Level[]; failed: string[] }> {
+  if (!SAFE_ID.test(id)) throw new HttpError(400, 'Geçersiz kimlik.');
+  let old: SheetMeta;
+  try {
+    old = JSON.parse(await fs.readFile(path.join(SHEETS_DIR, `${id}.json`), 'utf8')) as SheetMeta;
+  } catch {
+    throw new HttpError(404, 'Sayfa bulunamadı.');
+  }
+  const affected = (await readJsonDir<Level>(LEVELS_DIR)).filter((l) => l.sheet === id);
+  if (affected.length === 0) throw new HttpError(404, 'Bu sayfadan türemiş seviye yok.');
+  const sheet = await createSheet(old.subjects, old.style, quality);
+  const levels: Level[] = [];
+  const failed: string[] = [];
+  for (const level of affected) {
+    const index = old.subjects.findIndex((s) => s.en === level.subject);
+    const subject = old.subjects[index] ?? { en: level.subject ?? level.name, name: level.name };
+    const icon = index >= 0 ? sheet?.icons[index] : null;
+    const fromSheet = icon && sheet ? buildPuzzle(icon, level.size) : null;
+    const built = fromSheet && sheet
+      ? { ...fromSheet, sheet: sheet.meta.id }
+      : await buildSingle(subject, level.size, old.style, quality, SINGLE_RETRIES);
+    if (!built) {
+      failed.push(level.name);
+      continue;
+    }
+    levels.push(
+      await writeLevel({
+        name: level.name,
+        size: level.size,
+        rows: built.rows,
+        difficulty: built.difficulty,
+        sheet: built.sheet,
+        pack: level.pack,
+        order: level.order,
+        subject: subject.en,
+      }),
+    );
+    await fs.rm(path.join(LEVELS_DIR, `${level.id}.json`), { force: true });
+  }
+  return { levels, failed };
 }
 
 async function readJsonDir<T>(dir: string): Promise<T[]> {
@@ -362,6 +417,10 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
   }
 
   if (parts[0] === 'sheets') {
+    if (method === 'POST' && parts.length === 3 && parts[2] === 'regenerate') {
+      const body = await readBody(req);
+      return sendJson(res, 201, await queued(() => regenerateSheet(parts[1], body.quality === true)));
+    }
     if (method === 'GET' && parts.length === 1) {
       const sheets = await readJsonDir<SheetMeta>(SHEETS_DIR);
       sheets.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
@@ -387,7 +446,9 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     const body = await readBody(req);
     const subjects = parseSubjects(body.subjects);
     const style: SheetStyle = body.style === 'kontur' ? 'kontur' : 'siluet';
-    const { meta } = await queued(() => createSheet(subjects, style, body.quality === true));
+    const sheet = await queued(() => createSheet(subjects, style, body.quality === true));
+    if (!sheet) throw new HttpError(502, `Model istenen ızgarayı ${SHEET_ATTEMPTS} denemede tutturamadı; yeniden dene.`);
+    const { meta } = sheet;
     return sendJson(res, 201, meta);
   }
 

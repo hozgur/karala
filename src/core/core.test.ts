@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { formatRows, gridClues, lineClue, parseRows } from './clues';
-import { iconToGrid, sliceSheet } from './imageGrid';
+import { findCuts, iconToGrid, sliceSheet } from './imageGrid';
 import { EMPTY, FILLED, UNKNOWN, rateDifficulty, solve, solveLine } from './solver';
 
 const SAILBOAT = [
@@ -98,18 +98,44 @@ describe('görselden ızgaraya', () => {
   const sheet = new Uint8Array(width * height).fill(255);
   for (let y = 0; y < 4; y++) for (let x = 1; x < 3; x++) sheet[y * width + x] = 0;
 
-  it('hücreleri ayırır, mürekkebi kareye ortalar, boş hücreyi atlar', () => {
+  it('hücreleri ayırır, kısa kenarı sınırlı esnetip kareye tamamlar, boş hücreyi atlar', () => {
     const icons = sliceSheet(sheet, width, height, 2, 1);
     expect(icons).toHaveLength(2);
     expect(icons[1]).toBeNull();
     expect(icons[0]!.size).toBe(4);
-    expect(formatRows(iconToGrid(icons[0]!, 4, 128))).toEqual(['.##.', '.##.', '.##.', '.##.']);
+    // 2 piksellik çubuk 1.3 kat esneyip 3 piksele çıkar; kalan sütun beyaz kalır.
+    expect(formatRows(iconToGrid(icons[0]!, 4, 128))).toEqual(['###.', '###.', '###.', '###.']);
   });
 
   it('alan ortalamasıyla küçültür ve eşiğe uyar', () => {
     const icon = sliceSheet(sheet, width, height, 2, 1)[0]!;
-    // 2×2'de her hücre yarı siyah (ortalama 127.5).
+    // 2×2'de sol hücre tam siyah, sağ hücre yarı siyah (ortalama 127.5).
     expect(formatRows(iconToGrid(icon, 2, 128))).toEqual(['##', '##']);
-    expect(formatRows(iconToGrid(icon, 2, 100))).toEqual(['..', '..']);
+    expect(formatRows(iconToGrid(icon, 2, 100))).toEqual(['#.', '#.']);
+  });
+});
+
+describe('sayfa ızgarası', () => {
+  // 20×20'lik, 1 sütun × 2 satır beklenen sayfa; verilen satır aralıklarını siyaha boyar.
+  const make = (bands: [number, number][]) => {
+    const g = new Uint8Array(20 * 20).fill(255);
+    for (const [from, to] of bands) for (let y = from; y <= to; y++) for (let x = 5; x < 15; x++) g[y * 20 + x] = 0;
+    return g;
+  };
+
+  it('sınırdaki beyaz boşluğu kabul eder', () => {
+    expect(findCuts(make([[1, 7], [12, 18]]), 20, 20, 1, 2).fits).toBe(true);
+  });
+
+  it('sınırı yakındaki boşluğa kaydırır, komşu ikonu kesmez', () => {
+    const g = make([[1, 8], [10, 18]]);
+    const cuts = findCuts(g, 20, 20, 1, 2);
+    expect(cuts.fits).toBe(true);
+    expect(cuts.ys[0]).toEqual([0, 9, 20]);
+    expect(sliceSheet(g, 20, 20, 1, 2, cuts)[1]!.size).toBe(10);
+  });
+
+  it('sınır ikonun içinden geçiyorsa ızgaraya uymaz', () => {
+    expect(findCuts(make([[2, 17]]), 20, 20, 1, 2).fits).toBe(false);
   });
 });
