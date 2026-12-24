@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf25y05-5c4b",
+  "file": "sayfa-mxf25y05-5c4b.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "headphones",
+      "name": "Kulaklık"
+    },
+    {
+      "en": "computer mouse",
+      "name": "Bilgisayar faresi"
+    },
+    {
+      "en": "electric fan",
+      "name": "Vantilatör"
+    },
+    {
+      "en": "vacuum cleaner",
+      "name": "Elektrikli süpürge"
+    },
+    {
+      "en": "potted plant",
+      "name": "Saksı"
+    },
+    {
+      "en": "door",
+      "name": "Kapı"
+    },
+    {
+      "en": "window",
+      "name": "Pencere"
+    },
+    {
+      "en": "candlestick",
+      "name": "Şamdan"
+    },
+    {
+      "en": "house",
+      "name": "Ev"
+    },
+    {
+      "en": "bathtub",
+      "name": "Küvet"
+    },
+    {
+      "en": "toilet",
+      "name": "Tuvalet"
+    },
+    {
+      "en": "shower head",
+      "name": "Duş başlığı"
+    },
+    {
+      "en": "toothbrush",
+      "name": "Diş fırçası"
+    },
+    {
+      "en": "bucket",
+      "name": "Kova"
+    },
+    {
+      "en": "paper clip",
+      "name": "Ataş"
+    },
+    {
+      "en": "pencil",
+      "name": "Kalem"
+    }
+  ],
+  "style": "siluet",
+  "seed": 402571221,
+  "createdAt": "2026-12-08T18:54:23.550Z"
+}

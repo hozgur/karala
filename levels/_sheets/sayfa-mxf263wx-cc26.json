@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf263wx-cc26",
+  "file": "sayfa-mxf263wx-cc26.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "envelope",
+      "name": "Zarf"
+    },
+    {
+      "en": "book",
+      "name": "Kitap"
+    },
+    {
+      "en": "table",
+      "name": "Masa"
+    },
+    {
+      "en": "wardrobe",
+      "name": "Gardırop"
+    },
+    {
+      "en": "chest of drawers",
+      "name": "Şifonyer"
+    },
+    {
+      "en": "coffee mug",
+      "name": "Fincan"
+    },
+    {
+      "en": "toaster",
+      "name": "Ekmek kızartma makinesi"
+    },
+    {
+      "en": "hand mixer",
+      "name": "Mikser"
+    },
+    {
+      "en": "microwave oven",
+      "name": "Mikrodalga fırın"
+    },
+    {
+      "en": "smartphone",
+      "name": "Akıllı telefon"
+    },
+    {
+      "en": "loudspeaker",
+      "name": "Hoparlör"
+    },
+    {
+      "en": "remote control",
+      "name": "Kumanda"
+    },
+    {
+      "en": "battery",
+      "name": "Pil"
+    },
+    {
+      "en": "clothespin",
+      "name": "Mandal"
+    },
+    {
+      "en": "slippers",
+      "name": "Terlik"
+    },
+    {
+      "en": "mailbox",
+      "name": "Posta kutusu"
+    }
+  ],
+  "style": "siluet",
+  "seed": 208250703,
+  "createdAt": "2026-12-08T18:54:31.722Z"
+}

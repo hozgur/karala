@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx846u7c-fc0f",
+  "file": "sayfa-mx846u7c-fc0f.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "banana",
+      "name": "Muz"
+    },
+    {
+      "en": "pineapple",
+      "name": "Ananas"
+    },
+    {
+      "en": "strawberry",
+      "name": "Çilek"
+    },
+    {
+      "en": "bunch of grapes",
+      "name": "Üzüm"
+    },
+    {
+      "en": "watermelon slice",
+      "name": "Karpuz dilimi"
+    },
+    {
+      "en": "lemon",
+      "name": "Limon"
+    },
+    {
+      "en": "carrot",
+      "name": "Havuç"
+    },
+    {
+      "en": "corn cob",
+      "name": "Mısır"
+    },
+    {
+      "en": "chili pepper",
+      "name": "Acı biber"
+    },
+    {
+      "en": "eggplant",
+      "name": "Patlıcan"
+    },
+    {
+      "en": "broccoli",
+      "name": "Brokoli"
+    },
+    {
+      "en": "pumpkin",
+      "name": "Balkabağı"
+    },
+    {
+      "en": "onion",
+      "name": "Soğan"
+    },
+    {
+      "en": "avocado half",
+      "name": "Avokado"
+    },
+    {
+      "en": "radish",
+      "name": "Turp"
+    },
+    {
+      "en": "pizza slice",
+      "name": "Pizza dilimi"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1228247387,
+  "createdAt": "2026-12-03T22:16:41.295Z"
+}

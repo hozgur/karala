@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxgpz7n9-46eb",
+  "file": "sayfa-mxgpz7n9-46eb.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "garden gnome",
+      "name": "Cüce"
+    },
+    {
+      "en": "troll",
+      "name": "Trol"
+    },
+    {
+      "en": "genie",
+      "name": "Cin"
+    },
+    {
+      "en": "pegasus",
+      "name": "Kanatlı at"
+    },
+    {
+      "en": "phoenix",
+      "name": "Anka kuşu"
+    },
+    {
+      "en": "griffin",
+      "name": "Grifon"
+    },
+    {
+      "en": "werewolf",
+      "name": "Kurt adam"
+    },
+    {
+      "en": "vampire",
+      "name": "Vampir"
+    },
+    {
+      "en": "skull",
+      "name": "Kafatası"
+    },
+    {
+      "en": "cauldron",
+      "name": "Cadı kazanı"
+    },
+    {
+      "en": "spell book",
+      "name": "Büyü kitabı"
+    },
+    {
+      "en": "magic mirror",
+      "name": "Sihirli ayna"
+    },
+    {
+      "en": "frog prince with crown",
+      "name": "Kurbağa prens"
+    },
+    {
+      "en": "golden egg",
+      "name": "Altın yumurta"
+    },
+    {
+      "en": "giant beanstalk",
+      "name": "Fasulye sırığı"
+    },
+    {
+      "en": "knight helmet",
+      "name": "Şövalye miğferi"
+    }
+  ],
+  "style": "siluet",
+  "seed": 840622231,
+  "createdAt": "2026-12-09T22:49:48.360Z"
+}

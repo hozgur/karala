@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf254e3-01ce",
+  "file": "sayfa-mxf254e3-01ce.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "oak leaf",
+      "name": "Meşe yaprağı"
+    },
+    {
+      "en": "maple leaf",
+      "name": "Akçaağaç yaprağı"
+    },
+    {
+      "en": "cactus",
+      "name": "Kaktüs"
+    },
+    {
+      "en": "mushroom",
+      "name": "Mantar"
+    },
+    {
+      "en": "tulip",
+      "name": "Lale"
+    },
+    {
+      "en": "daisy",
+      "name": "Papatya"
+    },
+    {
+      "en": "lotus flower",
+      "name": "Nilüfer"
+    },
+    {
+      "en": "four leaf clover",
+      "name": "Dört yapraklı yonca"
+    },
+    {
+      "en": "pine cone",
+      "name": "Kozalak"
+    },
+    {
+      "en": "acorn",
+      "name": "Palamut"
+    },
+    {
+      "en": "snowman",
+      "name": "Kardan adam"
+    },
+    {
+      "en": "umbrella",
+      "name": "Şemsiye"
+    },
+    {
+      "en": "thermometer",
+      "name": "Termometre"
+    },
+    {
+      "en": "tropical island with palm tree",
+      "name": "Ada"
+    },
+    {
+      "en": "cave entrance",
+      "name": "Mağara"
+    },
+    {
+      "en": "apple tree",
+      "name": "Elma ağacı"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1955199445,
+  "createdAt": "2026-12-08T18:53:45.186Z"
+}

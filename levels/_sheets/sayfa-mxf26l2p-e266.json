@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf26l2p-e266",
+  "file": "sayfa-mxf26l2p-e266.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "magic wand",
+      "name": "Sihirli değnek"
+    },
+    {
+      "en": "crystal ball",
+      "name": "Kristal küre"
+    },
+    {
+      "en": "potion bottle",
+      "name": "İksir şişesi"
+    },
+    {
+      "en": "fairy",
+      "name": "Peri"
+    },
+    {
+      "en": "ghost",
+      "name": "Hayalet"
+    },
+    {
+      "en": "witch on broomstick",
+      "name": "Uçan cadı"
+    },
+    {
+      "en": "witch hat",
+      "name": "Cadı şapkası"
+    },
+    {
+      "en": "flying carpet",
+      "name": "Uçan halı"
+    },
+    {
+      "en": "magic oil lamp",
+      "name": "Sihirli lamba"
+    },
+    {
+      "en": "treasure chest",
+      "name": "Hazine sandığı"
+    },
+    {
+      "en": "shield",
+      "name": "Kalkan"
+    },
+    {
+      "en": "mushroom house",
+      "name": "Mantar ev"
+    },
+    {
+      "en": "glass slipper",
+      "name": "Cam ayakkabı"
+    },
+    {
+      "en": "pumpkin carriage",
+      "name": "Balkabağı araba"
+    },
+    {
+      "en": "crown",
+      "name": "Taç"
+    },
+    {
+      "en": "fairy tale castle",
+      "name": "Şato"
+    }
+  ],
+  "style": "siluet",
+  "seed": 2096671,
+  "createdAt": "2026-12-08T18:54:53.965Z"
+}

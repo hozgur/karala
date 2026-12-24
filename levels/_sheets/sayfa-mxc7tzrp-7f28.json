@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxc7tzrp-7f28",
+  "file": "sayfa-mxc7tzrp-7f28.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "stork standing on one leg",
+      "name": "Leylek"
+    },
+    {
+      "en": "goat with horns",
+      "name": "Keçi"
+    },
+    {
+      "en": "donkey",
+      "name": "Eşek"
+    },
+    {
+      "en": "pomegranate",
+      "name": "Nar"
+    },
+    {
+      "en": "sunflower",
+      "name": "Ayçiçeği"
+    },
+    {
+      "en": "olive branch with olives",
+      "name": "Zeytin dalı"
+    },
+    {
+      "en": "ear of wheat",
+      "name": "Buğday başağı"
+    },
+    {
+      "en": "rose with a stem",
+      "name": "Gül"
+    },
+    {
+      "en": "curved scimitar sword",
+      "name": "Kılıç"
+    },
+    {
+      "en": "genie oil lamp",
+      "name": "Kandil"
+    },
+    {
+      "en": "hanging lantern",
+      "name": "Fener"
+    },
+    {
+      "en": "pointed toe slipper",
+      "name": "Çarık"
+    },
+    {
+      "en": "hamsa hand amulet",
+      "name": "Fatma Ana eli"
+    },
+    {
+      "en": "horseshoe",
+      "name": "Nal"
+    },
+    {
+      "en": "hand coffee grinder with a crank",
+      "name": "Kahve değirmeni"
+    },
+    {
+      "en": "ornate street lamp",
+      "name": "Sokak lambası"
+    }
+  ],
+  "style": "siluet",
+  "seed": 204603177,
+  "createdAt": "2026-12-06T19:09:45.645Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx9avyhy-fc7c",
+  "file": "sayfa-mx9avyhy-fc7c.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "dice",
+      "name": "Zar"
+    },
+    {
+      "en": "chess knight piece",
+      "name": "Satranç atı"
+    },
+    {
+      "en": "chess rook piece",
+      "name": "Satranç kalesi"
+    },
+    {
+      "en": "chess pawn piece",
+      "name": "Piyon"
+    },
+    {
+      "en": "playing card ace of spades",
+      "name": "İskambil"
+    },
+    {
+      "en": "domino tile",
+      "name": "Domino"
+    },
+    {
+      "en": "puzzle piece",
+      "name": "Yapboz parçası"
+    },
+    {
+      "en": "game controller",
+      "name": "Oyun kolu"
+    },
+    {
+      "en": "arcade joystick",
+      "name": "Atari kolu"
+    },
+    {
+      "en": "arcade cabinet",
+      "name": "Atari makinesi"
+    },
+    {
+      "en": "billiard eight ball",
+      "name": "Bilardo topu"
+    },
+    {
+      "en": "yo-yo",
+      "name": "Yoyo"
+    },
+    {
+      "en": "spinning top",
+      "name": "Topaç"
+    },
+    {
+      "en": "teddy bear",
+      "name": "Oyuncak ayı"
+    },
+    {
+      "en": "rocking horse",
+      "name": "Sallanan at"
+    },
+    {
+      "en": "pinwheel toy",
+      "name": "Rüzgar gülü"
+    }
+  ],
+  "style": "siluet",
+  "seed": 680774345,
+  "createdAt": "2026-12-04T18:12:03.167Z"
+}

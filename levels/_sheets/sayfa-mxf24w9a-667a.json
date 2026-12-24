@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf24w9a-667a",
+  "file": "sayfa-mxf24w9a-667a.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "sun",
+      "name": "Güneş"
+    },
+    {
+      "en": "cloud",
+      "name": "Bulut"
+    },
+    {
+      "en": "rain cloud",
+      "name": "Yağmur bulutu"
+    },
+    {
+      "en": "lightning bolt",
+      "name": "Şimşek"
+    },
+    {
+      "en": "snowflake",
+      "name": "Kar tanesi"
+    },
+    {
+      "en": "rainbow",
+      "name": "Gökkuşağı"
+    },
+    {
+      "en": "crescent moon",
+      "name": "Hilal"
+    },
+    {
+      "en": "star",
+      "name": "Yıldız"
+    },
+    {
+      "en": "comet",
+      "name": "Kuyruklu yıldız"
+    },
+    {
+      "en": "volcano",
+      "name": "Volkan"
+    },
+    {
+      "en": "mountain",
+      "name": "Dağ"
+    },
+    {
+      "en": "waterfall",
+      "name": "Şelale"
+    },
+    {
+      "en": "tornado",
+      "name": "Kasırga"
+    },
+    {
+      "en": "water drop",
+      "name": "Su damlası"
+    },
+    {
+      "en": "ocean wave",
+      "name": "Dalga"
+    },
+    {
+      "en": "pine tree",
+      "name": "Çam ağacı"
+    }
+  ],
+  "style": "siluet",
+  "seed": 367258068,
+  "createdAt": "2026-12-08T18:53:37.797Z"
+}

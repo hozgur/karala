@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx9avdys-85d1",
+  "file": "sayfa-mx9avdys-85d1.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "medal with ribbon",
+      "name": "Madalya"
+    },
+    {
+      "en": "winner podium",
+      "name": "Kürsü"
+    },
+    {
+      "en": "checkered racing flag",
+      "name": "Damalı bayrak"
+    },
+    {
+      "en": "kettlebell",
+      "name": "Girya"
+    },
+    {
+      "en": "punching bag",
+      "name": "Kum torbası"
+    },
+    {
+      "en": "jump rope",
+      "name": "Atlama ipi"
+    },
+    {
+      "en": "roller skate",
+      "name": "Paten"
+    },
+    {
+      "en": "ice skate",
+      "name": "Buz pateni"
+    },
+    {
+      "en": "basketball hoop",
+      "name": "Pota"
+    },
+    {
+      "en": "soccer goal net",
+      "name": "Futbol kalesi"
+    },
+    {
+      "en": "bow and arrow",
+      "name": "Ok ve yay"
+    },
+    {
+      "en": "dartboard",
+      "name": "Dart tahtası"
+    },
+    {
+      "en": "crossed hockey sticks",
+      "name": "Hokey sopaları"
+    },
+    {
+      "en": "baseball bat and ball",
+      "name": "Beyzbol sopası"
+    },
+    {
+      "en": "golf club and ball",
+      "name": "Golf"
+    },
+    {
+      "en": "lifebuoy ring",
+      "name": "Can simidi"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1516240525,
+  "createdAt": "2026-12-04T18:11:36.543Z"
+}

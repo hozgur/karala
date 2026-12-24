@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxc7ttox-0588",
+  "file": "sayfa-mxc7ttox-0588.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "doner kebab on a vertical spit",
+      "name": "Döner"
+    },
+    {
+      "en": "shish kebab skewer",
+      "name": "Şiş kebap"
+    },
+    {
+      "en": "samovar",
+      "name": "Semaver"
+    },
+    {
+      "en": "goblet drum",
+      "name": "Darbuka"
+    },
+    {
+      "en": "oud lute",
+      "name": "Ud"
+    },
+    {
+      "en": "tambourine",
+      "name": "Def"
+    },
+    {
+      "en": "clay water jug with one handle",
+      "name": "Testi"
+    },
+    {
+      "en": "ancient amphora",
+      "name": "Amfora"
+    },
+    {
+      "en": "ancient greek column",
+      "name": "Sütun"
+    },
+    {
+      "en": "trojan horse on wheels",
+      "name": "Truva atı"
+    },
+    {
+      "en": "tall mushroom shaped rock",
+      "name": "Peri bacası"
+    },
+    {
+      "en": "suspension bridge",
+      "name": "Boğaz Köprüsü"
+    },
+    {
+      "en": "clock tower",
+      "name": "Saat kulesi"
+    },
+    {
+      "en": "stone aqueduct with arches",
+      "name": "Su kemeri"
+    },
+    {
+      "en": "small fishing boat",
+      "name": "Balıkçı teknesi"
+    },
+    {
+      "en": "cable car gondola",
+      "name": "Teleferik"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1269646865,
+  "createdAt": "2026-12-06T19:09:37.781Z"
+}

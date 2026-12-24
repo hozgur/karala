@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxc7ujb4-8b2c",
+  "file": "sayfa-mxc7ujb4-8b2c.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "hand saw",
+      "name": "Testere"
+    },
+    {
+      "en": "screwdriver",
+      "name": "Tornavida"
+    },
+    {
+      "en": "adjustable wrench",
+      "name": "İngiliz anahtarı"
+    },
+    {
+      "en": "pliers",
+      "name": "Pense"
+    },
+    {
+      "en": "power drill",
+      "name": "Matkap"
+    },
+    {
+      "en": "paint brush",
+      "name": "Boya fırçası"
+    },
+    {
+      "en": "paint roller",
+      "name": "Boya rulosu"
+    },
+    {
+      "en": "trowel",
+      "name": "Mala"
+    },
+    {
+      "en": "shovel",
+      "name": "Kürek"
+    },
+    {
+      "en": "pickaxe",
+      "name": "Kazma"
+    },
+    {
+      "en": "wheelbarrow",
+      "name": "El arabası"
+    },
+    {
+      "en": "step ladder",
+      "name": "Merdiven"
+    },
+    {
+      "en": "construction hard hat",
+      "name": "Baret"
+    },
+    {
+      "en": "anvil",
+      "name": "Örs"
+    },
+    {
+      "en": "bench vise",
+      "name": "Mengene"
+    },
+    {
+      "en": "toolbox",
+      "name": "Alet çantası"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1227246295,
+  "createdAt": "2026-12-06T19:10:11.490Z"
+}

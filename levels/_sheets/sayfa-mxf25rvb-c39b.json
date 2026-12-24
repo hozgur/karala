@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf25rvb-c39b",
+  "file": "sayfa-mxf25rvb-c39b.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "refrigerator",
+      "name": "Buzdolabı"
+    },
+    {
+      "en": "washing machine",
+      "name": "Çamaşır makinesi"
+    },
+    {
+      "en": "television",
+      "name": "Televizyon"
+    },
+    {
+      "en": "sofa",
+      "name": "Koltuk"
+    },
+    {
+      "en": "bed",
+      "name": "Yatak"
+    },
+    {
+      "en": "clothes iron",
+      "name": "Ütü"
+    },
+    {
+      "en": "clothes hanger",
+      "name": "Askı"
+    },
+    {
+      "en": "hand mirror",
+      "name": "El aynası"
+    },
+    {
+      "en": "vase",
+      "name": "Vazo"
+    },
+    {
+      "en": "candle",
+      "name": "Mum"
+    },
+    {
+      "en": "light bulb",
+      "name": "Ampul"
+    },
+    {
+      "en": "key",
+      "name": "Anahtar"
+    },
+    {
+      "en": "padlock",
+      "name": "Asma kilit"
+    },
+    {
+      "en": "alarm clock",
+      "name": "Çalar saat"
+    },
+    {
+      "en": "radio",
+      "name": "Radyo"
+    },
+    {
+      "en": "laptop",
+      "name": "Dizüstü bilgisayar"
+    }
+  ],
+  "style": "siluet",
+  "seed": 817139852,
+  "createdAt": "2026-12-08T18:54:16.119Z"
+}

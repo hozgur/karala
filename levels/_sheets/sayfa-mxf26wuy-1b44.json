@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf26wuy-1b44",
+  "file": "sayfa-mxf26wuy-1b44.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "top hat with rabbit",
+      "name": "Sihirbaz şapkası"
+    },
+    {
+      "en": "princess tower",
+      "name": "Prenses kulesi"
+    },
+    {
+      "en": "princess",
+      "name": "Prenses"
+    },
+    {
+      "en": "king",
+      "name": "Kral"
+    },
+    {
+      "en": "angel",
+      "name": "Melek"
+    },
+    {
+      "en": "viking helmet",
+      "name": "Viking miğferi"
+    },
+    {
+      "en": "sword in the stone",
+      "name": "Taştaki kılıç"
+    },
+    {
+      "en": "pirate flag",
+      "name": "Korsan bayrağı"
+    },
+    {
+      "en": "sea serpent",
+      "name": "Deniz yılanı"
+    },
+    {
+      "en": "wishing well",
+      "name": "Dilek kuyusu"
+    },
+    {
+      "en": "dreamcatcher",
+      "name": "Rüya kapanı"
+    },
+    {
+      "en": "spider web",
+      "name": "Örümcek ağı"
+    },
+    {
+      "en": "jack o lantern",
+      "name": "Balkabağı fener"
+    },
+    {
+      "en": "tombstone",
+      "name": "Mezar taşı"
+    },
+    {
+      "en": "little red riding hood",
+      "name": "Kırmızı başlıklı kız"
+    },
+    {
+      "en": "cat in boots",
+      "name": "Çizmeli kedi"
+    }
+  ],
+  "style": "siluet",
+  "seed": 754689993,
+  "createdAt": "2026-12-08T18:55:08.733Z"
+}

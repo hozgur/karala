@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx8475d7-9b34",
+  "file": "sayfa-mx8475d7-9b34.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "cookie",
+      "name": "Kurabiye"
+    },
+    {
+      "en": "chocolate bar",
+      "name": "Çikolata"
+    },
+    {
+      "en": "wrapped candy",
+      "name": "Şeker"
+    },
+    {
+      "en": "popsicle",
+      "name": "Buzlu çubuk"
+    },
+    {
+      "en": "wine glass",
+      "name": "Kadeh"
+    },
+    {
+      "en": "cocktail glass with umbrella",
+      "name": "Kokteyl"
+    },
+    {
+      "en": "mug of beer with foam",
+      "name": "Bira bardağı"
+    },
+    {
+      "en": "coffee pot",
+      "name": "Cezve"
+    },
+    {
+      "en": "milk carton",
+      "name": "Süt kutusu"
+    },
+    {
+      "en": "soda can with straw",
+      "name": "Gazoz"
+    },
+    {
+      "en": "frying pan",
+      "name": "Tava"
+    },
+    {
+      "en": "cooking pot with lid",
+      "name": "Tencere"
+    },
+    {
+      "en": "chef hat",
+      "name": "Aşçı şapkası"
+    },
+    {
+      "en": "fork and knife",
+      "name": "Çatal bıçak"
+    },
+    {
+      "en": "whisk",
+      "name": "Çırpıcı"
+    },
+    {
+      "en": "rolling pin",
+      "name": "Oklava"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1200200140,
+  "createdAt": "2026-12-03T22:16:55.759Z"
+}

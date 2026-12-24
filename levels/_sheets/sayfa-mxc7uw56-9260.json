@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxc7uw56-9260",
+  "file": "sayfa-mxc7uw56-9260.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "gear cog wheel",
+      "name": "Dişli"
+    },
+    {
+      "en": "bolt and nut",
+      "name": "Cıvata"
+    },
+    {
+      "en": "paint can with dripping paint",
+      "name": "Boya kovası"
+    },
+    {
+      "en": "welding mask",
+      "name": "Kaynak maskesi"
+    },
+    {
+      "en": "traffic cone",
+      "name": "Trafik konisi"
+    },
+    {
+      "en": "crane hook",
+      "name": "Vinç kancası"
+    },
+    {
+      "en": "watering can",
+      "name": "Sulama kabı"
+    },
+    {
+      "en": "sickle",
+      "name": "Orak"
+    },
+    {
+      "en": "broom",
+      "name": "Süpürge"
+    },
+    {
+      "en": "water faucet tap",
+      "name": "Musluk"
+    },
+    {
+      "en": "plunger",
+      "name": "Lavabo pompası"
+    },
+    {
+      "en": "electric plug",
+      "name": "Fiş"
+    },
+    {
+      "en": "excavator",
+      "name": "Kepçe"
+    },
+    {
+      "en": "forklift",
+      "name": "Forklift"
+    },
+    {
+      "en": "gas pump",
+      "name": "Benzin pompası"
+    },
+    {
+      "en": "fire hydrant",
+      "name": "Yangın musluğu"
+    }
+  ],
+  "style": "siluet",
+  "seed": 443436912,
+  "createdAt": "2026-12-06T19:10:28.111Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx846zs1-037b",
+  "file": "sayfa-mx846zs1-037b.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "hamburger",
+      "name": "Hamburger"
+    },
+    {
+      "en": "hot dog",
+      "name": "Sosisli"
+    },
+    {
+      "en": "french fries in a box",
+      "name": "Patates kızartması"
+    },
+    {
+      "en": "taco",
+      "name": "Tako"
+    },
+    {
+      "en": "croissant",
+      "name": "Kruvasan"
+    },
+    {
+      "en": "pretzel",
+      "name": "Pretzel"
+    },
+    {
+      "en": "loaf of bread",
+      "name": "Ekmek"
+    },
+    {
+      "en": "wedge of cheese with holes",
+      "name": "Peynir"
+    },
+    {
+      "en": "fried egg",
+      "name": "Sahanda yumurta"
+    },
+    {
+      "en": "chicken drumstick",
+      "name": "Tavuk but"
+    },
+    {
+      "en": "whole fish on a plate",
+      "name": "Tabakta balık"
+    },
+    {
+      "en": "sushi roll",
+      "name": "Suşi"
+    },
+    {
+      "en": "bowl of noodles with chopsticks",
+      "name": "Erişte"
+    },
+    {
+      "en": "donut",
+      "name": "Donut"
+    },
+    {
+      "en": "birthday cake with candles",
+      "name": "Doğum günü pastası"
+    },
+    {
+      "en": "slice of pie",
+      "name": "Turta dilimi"
+    }
+  ],
+  "style": "siluet",
+  "seed": 2024689412,
+  "createdAt": "2026-12-03T22:16:48.496Z"
+}

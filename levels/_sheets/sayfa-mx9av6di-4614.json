@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mx9av6di-4614",
+  "file": "sayfa-mx9av6di-4614.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "soccer ball",
+      "name": "Futbol topu"
+    },
+    {
+      "en": "basketball",
+      "name": "Basketbol topu"
+    },
+    {
+      "en": "volleyball",
+      "name": "Voleybol topu"
+    },
+    {
+      "en": "rugby ball",
+      "name": "Ragbi topu"
+    },
+    {
+      "en": "tennis racket",
+      "name": "Tenis raketi"
+    },
+    {
+      "en": "table tennis paddle",
+      "name": "Masa tenisi raketi"
+    },
+    {
+      "en": "shuttlecock",
+      "name": "Badminton topu"
+    },
+    {
+      "en": "bowling pin and ball",
+      "name": "Bovling"
+    },
+    {
+      "en": "boxing glove",
+      "name": "Boks eldiveni"
+    },
+    {
+      "en": "baseball glove",
+      "name": "Beyzbol eldiveni"
+    },
+    {
+      "en": "football helmet",
+      "name": "Kask"
+    },
+    {
+      "en": "sneaker",
+      "name": "Spor ayakkabı"
+    },
+    {
+      "en": "soccer jersey",
+      "name": "Forma"
+    },
+    {
+      "en": "whistle",
+      "name": "Düdük"
+    },
+    {
+      "en": "stopwatch",
+      "name": "Kronometre"
+    },
+    {
+      "en": "trophy cup",
+      "name": "Kupa"
+    }
+  ],
+  "style": "siluet",
+  "seed": 274786437,
+  "createdAt": "2026-12-04T18:11:23.222Z"
+}

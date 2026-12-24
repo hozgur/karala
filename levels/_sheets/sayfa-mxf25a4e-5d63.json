@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxf25a4e-5d63",
+  "file": "sayfa-mxf25a4e-5d63.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "seashell",
+      "name": "Deniz kabuğu"
+    },
+    {
+      "en": "iceberg",
+      "name": "Buzdağı"
+    },
+    {
+      "en": "flame",
+      "name": "Alev"
+    },
+    {
+      "en": "icicles",
+      "name": "Buz sarkıtı"
+    },
+    {
+      "en": "snail",
+      "name": "Salyangoz"
+    },
+    {
+      "en": "bamboo",
+      "name": "Bambu"
+    },
+    {
+      "en": "lavender",
+      "name": "Lavanta"
+    },
+    {
+      "en": "dandelion",
+      "name": "Karahindiba"
+    },
+    {
+      "en": "crystal",
+      "name": "Kristal"
+    },
+    {
+      "en": "planet saturn",
+      "name": "Satürn"
+    },
+    {
+      "en": "sun behind cloud",
+      "name": "Bulutlu güneş"
+    },
+    {
+      "en": "sunset over sea",
+      "name": "Gün batımı"
+    },
+    {
+      "en": "tree stump",
+      "name": "Ağaç kütüğü"
+    },
+    {
+      "en": "weeping willow tree",
+      "name": "Söğüt"
+    },
+    {
+      "en": "poppy flower",
+      "name": "Gelincik"
+    },
+    {
+      "en": "thistle",
+      "name": "Deve dikeni"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1580137625,
+  "createdAt": "2026-12-08T18:53:53.099Z"
+}

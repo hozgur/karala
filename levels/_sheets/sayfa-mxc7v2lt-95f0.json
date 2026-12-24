@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-mxc7v2lt-95f0",
+  "file": "sayfa-mxc7v2lt-95f0.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "stethoscope",
+      "name": "Stetoskop"
+    },
+    {
+      "en": "syringe",
+      "name": "Şırınga"
+    },
+    {
+      "en": "tooth",
+      "name": "Diş"
+    },
+    {
+      "en": "mortar and pestle",
+      "name": "Havan"
+    },
+    {
+      "en": "balance scale",
+      "name": "Terazi"
+    },
+    {
+      "en": "painter palette with a brush",
+      "name": "Ressam paleti"
+    },
+    {
+      "en": "easel with a canvas",
+      "name": "Şövale"
+    },
+    {
+      "en": "erlenmeyer flask",
+      "name": "Deney şişesi"
+    },
+    {
+      "en": "magnifying glass",
+      "name": "Büyüteç"
+    },
+    {
+      "en": "graduation cap",
+      "name": "Mezuniyet kepi"
+    },
+    {
+      "en": "quill pen in an inkwell",
+      "name": "Tüy kalem"
+    },
+    {
+      "en": "vintage microphone",
+      "name": "Mikrofon"
+    },
+    {
+      "en": "clapperboard",
+      "name": "Klaket"
+    },
+    {
+      "en": "megaphone",
+      "name": "Megafon"
+    },
+    {
+      "en": "globe on a stand",
+      "name": "Dünya küresi"
+    },
+    {
+      "en": "drawing compass",
+      "name": "Pergel"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1727130497,
+  "createdAt": "2026-12-06T19:10:36.995Z"
+}
