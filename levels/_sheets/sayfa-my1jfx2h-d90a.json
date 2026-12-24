@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-my1jfx2h-d90a",
+  "file": "sayfa-my1jfx2h-d90a.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "giant panda sitting",
+      "name": "Panda"
+    },
+    {
+      "en": "tiger walking side view",
+      "name": "Kaplan"
+    },
+    {
+      "en": "zebra side view",
+      "name": "Zebra"
+    },
+    {
+      "en": "hippopotamus side view",
+      "name": "Su aygırı"
+    },
+    {
+      "en": "llama side view",
+      "name": "Lama"
+    },
+    {
+      "en": "raccoon",
+      "name": "Rakun"
+    },
+    {
+      "en": "beaver",
+      "name": "Kunduz"
+    },
+    {
+      "en": "toucan on a branch",
+      "name": "Tukan"
+    },
+    {
+      "en": "ostrich side view",
+      "name": "Deve kuşu"
+    },
+    {
+      "en": "pelican side view",
+      "name": "Pelikan"
+    },
+    {
+      "en": "chameleon on a branch",
+      "name": "Bukalemun"
+    },
+    {
+      "en": "dragonfly top view",
+      "name": "Yusufçuk"
+    },
+    {
+      "en": "walrus with tusks",
+      "name": "Mors"
+    },
+    {
+      "en": "seal balancing a ball on its nose",
+      "name": "Top oynayan fok"
+    },
+    {
+      "en": "manta ray top view",
+      "name": "Vatoz"
+    },
+    {
+      "en": "swordfish side view",
+      "name": "Kılıç balığı"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1774714601,
+  "createdAt": "2026-12-24T12:29:02.404Z"
+}

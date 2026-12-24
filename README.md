@@ -4,7 +4,7 @@ Tarayıcıda oynanan bir nonogram (kare karalamaca) oyunu. Bulmacaların resimle
 
 ## Özellikler
 
-- 10×10, 15×15 ve 20×20 ebatlarında 50'şer bulmacalık üç paket (toplam 150 bulmaca).
+- 10×10, 15×15, 20×20 ve 25×25 ebatlarında 50'şer bulmacalık 11 paket (toplam 550 bulmaca).
 - Her bulmacanın tek çözümü vardır; çözücü bunu üretim sırasında doğrular.
 - Bir satır ya da sütun tamamlanınca kalan hücrelere otomatik × konur.
 - Geri al / yinele, ipucu ve denetleme.
@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-Ardından terminalde yazan adresi tarayıcıda aç. Hazır 150 bulmaca `levels/` klasöründen gelir; oynamak için başka bir şey gerekmez.
+Ardından terminalde yazan adresi tarayıcıda aç. Hazır 550 bulmaca `levels/` klasöründen gelir; oynamak için başka bir şey gerekmez.
 
 Diğer komutlar:
 

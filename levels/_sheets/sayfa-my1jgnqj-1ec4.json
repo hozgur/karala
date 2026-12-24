@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-my1jgnqj-1ec4",
+  "file": "sayfa-my1jgnqj-1ec4.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "eiffel tower",
+      "name": "Eyfel Kulesi"
+    },
+    {
+      "en": "statue of liberty",
+      "name": "Özgürlük Heykeli"
+    },
+    {
+      "en": "steam locomotive side view",
+      "name": "Buharlı lokomotif"
+    },
+    {
+      "en": "army tank side view",
+      "name": "Tank"
+    },
+    {
+      "en": "airship blimp side view",
+      "name": "Zeplin"
+    },
+    {
+      "en": "parachutist under a parachute",
+      "name": "Paraşütçü"
+    },
+    {
+      "en": "ferris wheel",
+      "name": "Dönme dolap"
+    },
+    {
+      "en": "camper van side view",
+      "name": "Karavan"
+    },
+    {
+      "en": "formula race car side view",
+      "name": "Yarış arabası"
+    },
+    {
+      "en": "vespa scooter side view",
+      "name": "Skuter"
+    },
+    {
+      "en": "cement mixer truck side view",
+      "name": "Beton mikseri"
+    },
+    {
+      "en": "dump truck side view",
+      "name": "Damperli kamyon"
+    },
+    {
+      "en": "satellite with solar panels",
+      "name": "Uydu"
+    },
+    {
+      "en": "flying saucer with a light beam",
+      "name": "Uçan daire"
+    },
+    {
+      "en": "scarecrow",
+      "name": "Korkuluk"
+    },
+    {
+      "en": "totem pole",
+      "name": "Totem"
+    }
+  ],
+  "style": "siluet",
+  "seed": 175975716,
+  "createdAt": "2026-12-24T12:29:33.410Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-my1jgd6g-f4c9",
+  "file": "sayfa-my1jgd6g-f4c9.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "squid",
+      "name": "Kalamar"
+    },
+    {
+      "en": "ant side view",
+      "name": "Karınca"
+    },
+    {
+      "en": "grasshopper side view",
+      "name": "Çekirge"
+    },
+    {
+      "en": "woolly mammoth side view",
+      "name": "Mamut"
+    },
+    {
+      "en": "triceratops side view",
+      "name": "Triceratops"
+    },
+    {
+      "en": "samurai warrior with a sword",
+      "name": "Samuray"
+    },
+    {
+      "en": "ninja",
+      "name": "Ninja"
+    },
+    {
+      "en": "pharaoh head",
+      "name": "Firavun"
+    },
+    {
+      "en": "clown face with curly hair",
+      "name": "Palyaço"
+    },
+    {
+      "en": "scuba diver swimming",
+      "name": "Dalgıç"
+    },
+    {
+      "en": "firefighter with a hose",
+      "name": "İtfaiyeci"
+    },
+    {
+      "en": "rock guitarist playing",
+      "name": "Gitarist"
+    },
+    {
+      "en": "saxophone",
+      "name": "Saksafon"
+    },
+    {
+      "en": "harp",
+      "name": "Arp"
+    },
+    {
+      "en": "accordion",
+      "name": "Akordeon"
+    },
+    {
+      "en": "drum kit",
+      "name": "Bateri"
+    }
+  ],
+  "style": "siluet",
+  "seed": 2070940010,
+  "createdAt": "2026-12-24T12:29:19.219Z"
+}
