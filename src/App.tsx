@@ -5,6 +5,8 @@ import { DesignerScreen } from './designer/DesignerScreen';
 import { GameScreen } from './game/GameScreen';
 import { groupLevels } from './game/groups';
 import { LevelSelect } from './game/LevelSelect';
+import { StatsScreen } from './game/StatsScreen';
+import { importSolved } from './game/stats';
 import { loadChallenge, loadProgress, saveChallenge } from './game/progress';
 
 const go = (hash: string) => {
@@ -24,6 +26,7 @@ export function App() {
   const reload = useCallback(() => {
     Promise.all([listLevels(), listPacks()])
       .then(([levels, packs]) => {
+        importSolved(levels);
         setData({ levels, packs });
         setError(null);
       })
@@ -44,6 +47,10 @@ export function App() {
 
   if (route === '#/tasarim') {
     return <DesignerScreen levels={data.levels} packs={data.packs} onChanged={reload} onBack={() => go('#/')} />;
+  }
+
+  if (route === '#/istatistik') {
+    return <StatsScreen levels={data.levels} onBack={() => go('#/')} onPlay={(id) => go(`#/oyna/${id}`)} />;
   }
 
   const playId = route.startsWith('#/oyna/') ? route.slice('#/oyna/'.length) : null;
@@ -72,6 +79,7 @@ export function App() {
       challenge={challenge}
       onToggleChallenge={toggleChallenge}
       onPlay={(id) => go(`#/oyna/${id}`)}
+      onStats={() => go('#/istatistik')}
       onDesigner={() => go('#/tasarim')}
     />
   );

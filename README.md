@@ -9,6 +9,7 @@ Tarayıcıda oynanan bir nonogram (kare karalamaca) oyunu. Bulmacaların resimle
 - Bir satır ya da sütun tamamlanınca kalan hücrelere otomatik × konur.
 - Geri al / yinele, ipucu ve denetleme.
 - **Challenge modu:** boş olması gereken hücreyi doldurmak bir hak götürür; 5 hak bitince oyun biter.
+- **İstatistikler:** günlük seri, çözüm takvimi, ebat ve zorluğa göre süreler, rekorlar, challenge sonuçları.
 - İlerleme tarayıcıda (`localStorage`) saklanır.
 - **Tasarımcı:** yeni paket üretme, beğenilmeyen resmi yeniden üretme ya da başka konuyla değiştirme, elle düzenleme.
 

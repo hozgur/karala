@@ -3,6 +3,7 @@ import { column, gridClues, lineClue, parseRows, sameClue } from '../core/clues'
 import type { Level } from '../core/types';
 import { Board } from '../ui/Board';
 import { MAX_LIVES, formatTime, loadProgress, saveProgress } from './progress';
+import { addRecord } from './stats';
 
 const HELP = 'Sol tık doldurur, sağ tık çarpı koyar; sürükleyerek boyayabilirsin.';
 const FLASH_MS = 1400;
@@ -43,6 +44,8 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
   const [elapsed, setElapsed] = useState(saved?.elapsed ?? 0);
   const [lives, setLives] = useState(saved?.lives ?? MAX_LIVES);
   const livesRef = useRef(lives);
+  // Yarım kalmış eski kayıtta ipucu sayısı bilinmez; yeni oyun sıfırdan sayar.
+  const hintsRef = useRef<number | undefined>(saved ? saved.hints : 0);
 
   const cellsRef = useRef(cells);
   const drag = useRef<Drag | null>(null);
@@ -55,6 +58,9 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
   const won = doneRows.every(Boolean) && doneCols.every(Boolean);
   const lost = challenge && !won && lives <= 0;
   const over = won || lost;
+  const outcome = won ? 'won' : lost ? 'lost' : null;
+  // Bitmiş bir oyunu yeniden açmak günlüğe ikinci kez yazılmasın.
+  const recorded = useRef(outcome);
 
   useEffect(() => {
     if (over) return;
@@ -68,6 +74,7 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
         cells: cellsRef.current.map((r) => r.join('')),
         elapsed: elapsedRef.current,
         done: won,
+        hints: hintsRef.current,
         // Mod kapalıyken oynamak kayıtlı hakları silmesin; yoksa kapatıp açmak hakları tazelerdi.
         ...(challenge
           ? { lives: livesRef.current, challenge: won }
@@ -79,6 +86,22 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
     // Ekrandan çıkarken geçen süre de kaydedilsin.
     return store;
   }, [cells, won, lives, challenge, level.id]);
+
+  useEffect(() => {
+    if (outcome && recorded.current !== outcome) {
+      addRecord({
+        id: level.id,
+        size: n,
+        difficulty: level.difficulty,
+        won,
+        elapsed: elapsedRef.current,
+        at: Date.now(),
+        hints: hintsRef.current,
+        ...(challenge ? { challenge: true, lives: livesRef.current } : {}),
+      });
+    }
+    recorded.current = outcome;
+  }, [outcome]);
 
   const apply = (next: number[][]) => {
     cellsRef.current = next;
@@ -184,6 +207,7 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
     setElapsed(0);
     livesRef.current = MAX_LIVES;
     setLives(MAX_LIVES);
+    hintsRef.current = 0;
     setUndo([]);
     setRedo([]);
     setMessage(HELP);
@@ -207,6 +231,7 @@ export function GameScreen({ level, challenge, onBack, onNext }: Props) {
     );
     if (!todo.length) return;
     const [x, y] = todo[Math.floor(Math.random() * todo.length)];
+    hintsRef.current = (hintsRef.current ?? 0) + 1;
     commit(cellsRef.current);
     apply(withCell(x, y, solution[y][x] ? 1 : 2));
     flashCells([[x, y]], 'hint');

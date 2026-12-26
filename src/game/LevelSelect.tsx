@@ -28,10 +28,11 @@ interface Props {
   challenge: boolean;
   onToggleChallenge: () => void;
   onPlay: (id: string) => void;
+  onStats: () => void;
   onDesigner: () => void;
 }
 
-export function LevelSelect({ groups, challenge, onToggleChallenge, onPlay, onDesigner }: Props) {
+export function LevelSelect({ groups, challenge, onToggleChallenge, onPlay, onStats, onDesigner }: Props) {
   // Aynı anda tek paket açık durur; son açılan hatırlanır.
   const [openKey, setOpenKey] = useState<string | null>(loadOpen);
   const toggle = (key: string) => {
@@ -46,7 +47,7 @@ export function LevelSelect({ groups, challenge, onToggleChallenge, onPlay, onDe
 
   return (
     <div className="screen">
-      <header className="bar">
+      <header className="bar home">
         <h1>Karala</h1>
         <button
           className={challenge ? 'on' : ''}
@@ -56,6 +57,7 @@ export function LevelSelect({ groups, challenge, onToggleChallenge, onPlay, onDe
         >
           ♥ Challenge: {challenge ? 'açık' : 'kapalı'}
         </button>
+        <button onClick={onStats}>İstatistikler</button>
         <button onClick={onDesigner}>Tasarımcı</button>
       </header>
 

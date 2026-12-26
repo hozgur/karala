@@ -7,6 +7,8 @@ export interface Progress {
   lives?: number;
   /** Seviye challenge modunda tamamlandı. */
   challenge?: boolean;
+  /** Bu oyunda kullanılan ipucu sayısı; sayılmaya başlanmadan önceki oyunlarda yoktur. */
+  hints?: number;
 }
 
 export const MAX_LIVES = 5;

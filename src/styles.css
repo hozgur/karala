@@ -63,6 +63,20 @@ body {
   align-items: center;
   gap: 10px;
 }
+.bar.home {
+  flex-wrap: wrap;
+}
+.bar.home h1 {
+  flex: 1 0 auto;
+}
+.bar.home button {
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .bar.home h1 {
+    flex-basis: 100%;
+  }
+}
 .game .bar {
   max-width: 640px;
 }
@@ -499,4 +513,128 @@ h2 small {
 }
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* İstatistikler */
+.hero {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.hero small {
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.tile-value {
+  font-size: 24px;
+  font-weight: 700;
+}
+.calendar {
+  display: grid;
+  grid-template-columns: 30px repeat(26, minmax(0, 28px));
+}
+.month,
+.weekday {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.month {
+  width: 0;
+  height: 18px;
+}
+.weekday {
+  align-self: center;
+  line-height: 1;
+  height: 11px;
+}
+.day-hit {
+  padding: 1px;
+}
+.day {
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--line) 45%, var(--panel));
+}
+.day-hit:hover .day {
+  outline: 2px solid var(--ink);
+}
+.day.d1 {
+  background: color-mix(in srgb, var(--accent) 40%, var(--panel));
+}
+.day.d2 {
+  background: color-mix(in srgb, var(--accent) 60%, var(--panel));
+}
+.day.d3 {
+  background: color-mix(in srgb, var(--accent) 80%, var(--panel));
+}
+.day.d4 {
+  background: var(--accent);
+}
+.calendar-foot {
+  justify-content: space-between;
+}
+.legend,
+.legend > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.legend {
+  gap: 10px;
+}
+.legend .day {
+  width: 12px;
+}
+summary {
+  cursor: pointer;
+}
+.times {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+.times th,
+.times td {
+  padding: 8px 12px 8px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.times thead th {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.times tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.times .pack-bar {
+  display: block;
+  max-width: 140px;
+}
+.times.days {
+  max-width: 320px;
+}
+.best-name {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
 }
