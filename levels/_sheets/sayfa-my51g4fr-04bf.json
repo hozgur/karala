@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-my51g4fr-04bf",
+  "file": "sayfa-my51g4fr-04bf.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "biplane side view",
+      "name": "Çift kanatlı uçak"
+    },
+    {
+      "en": "semi truck side view",
+      "name": "Tır"
+    },
+    {
+      "en": "excavator side view",
+      "name": "Ekskavatör"
+    },
+    {
+      "en": "double decker bus side view",
+      "name": "İki katlı otobüs"
+    },
+    {
+      "en": "snowmobile side view",
+      "name": "Kar motosikleti"
+    },
+    {
+      "en": "horse drawn carriage",
+      "name": "At arabası"
+    },
+    {
+      "en": "gondola boat with gondolier",
+      "name": "Gondol"
+    },
+    {
+      "en": "lunar lander on legs",
+      "name": "Ay modülü"
+    },
+    {
+      "en": "fighter jet top view",
+      "name": "Savaş uçağı"
+    },
+    {
+      "en": "wheelchair side view",
+      "name": "Tekerlekli sandalye"
+    },
+    {
+      "en": "baby stroller side view",
+      "name": "Bebek arabası"
+    },
+    {
+      "en": "tow truck side view",
+      "name": "Çekici"
+    },
+    {
+      "en": "rocking chair side view",
+      "name": "Sallanan sandalye"
+    },
+    {
+      "en": "fireplace with fire",
+      "name": "Şömine"
+    },
+    {
+      "en": "water fountain with tiers",
+      "name": "Fıskiye"
+    },
+    {
+      "en": "jukebox front view",
+      "name": "Müzik dolabı"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1201834485,
+  "createdAt": "2026-12-26T23:16:19.449Z"
+}

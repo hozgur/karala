@@ -1,0 +1,75 @@
+{
+  "id": "sayfa-my51gaol-b023",
+  "file": "sayfa-my51gaol-b023.png",
+  "cols": 4,
+  "rows": 4,
+  "subjects": [
+    {
+      "en": "pharaoh head front view",
+      "name": "Firavun"
+    },
+    {
+      "en": "great sphinx side view",
+      "name": "Sfenks"
+    },
+    {
+      "en": "moai statue head",
+      "name": "Moai heykeli"
+    },
+    {
+      "en": "leaning tower of pisa",
+      "name": "Pisa Kulesi"
+    },
+    {
+      "en": "taj mahal front view",
+      "name": "Tac Mahal"
+    },
+    {
+      "en": "archer drawing a bow",
+      "name": "Okçu"
+    },
+    {
+      "en": "surfer riding a wave",
+      "name": "Sörfçü"
+    },
+    {
+      "en": "fisherman with fishing rod",
+      "name": "Balıkçı"
+    },
+    {
+      "en": "flamenco dancer woman",
+      "name": "Flamenko dansçısı"
+    },
+    {
+      "en": "skateboarder jumping",
+      "name": "Kaykaycı"
+    },
+    {
+      "en": "detective with hat and pipe",
+      "name": "Dedektif"
+    },
+    {
+      "en": "chef holding a tray",
+      "name": "Aşçı"
+    },
+    {
+      "en": "mountain climber with backpack",
+      "name": "Dağcı"
+    },
+    {
+      "en": "jockey riding a horse",
+      "name": "Jokey"
+    },
+    {
+      "en": "roman gladiator with shield",
+      "name": "Gladyatör"
+    },
+    {
+      "en": "scuba diver swimming",
+      "name": "Dalgıç"
+    }
+  ],
+  "style": "siluet",
+  "seed": 1321916345,
+  "createdAt": "2026-12-26T23:16:27.551Z"
+}
